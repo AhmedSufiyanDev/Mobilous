@@ -1,0 +1,25 @@
+body {
+    margin: 0 !important;
+    font-family: 'DM Sans', sans-serif;
+    /*font-family: 'Roboto', 'sans-serif' !important;*/
+    font-style: normal;
+    background: #fcfafa !important;
+}
+
+.MuiTypography-body1 {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.MuiAppBar-colorPrimary {
+    background-color: #36BA80 !important;
+}
+
+.MuiButton-textPrimary {
+    color: #36BA80 !important;
+}
+
+@font-face {
+    font-family: 'DM Sans', sans-serif;
+    /*src: local('Lato'), url(./fonts/RobotoCondensed-Regular.ttf) format('opentype');*/
+    src: local('Lato'), url('./fonts/DMSans-Regular.ttf') format('opentype');
+}

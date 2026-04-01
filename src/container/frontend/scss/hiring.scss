@@ -1,0 +1,724 @@
+.banner-top-padd-hiring {
+  padding: 40px 0px 21px;
+}
+
+.heading-text-align h2 {
+  text-align: center;
+}
+
+.heading-text-align p {
+  text-align: center;
+}
+
+.ui-main-padding {
+  padding: 10px 0px 0px;
+}
+
+.banner-img-detail {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.banner-content-detail {
+  position: relative;
+  z-index: 4;
+}
+
+.banner-content-detail h2 {
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 57px;
+  color: #ffffff;
+  margin-top: 0px;
+  margin-bottom: 6px;
+  text-align: center;
+  // text-transform: capitalize;
+}
+
+// .banner-content-detail h2:nth-child(17)::first-letter {
+//   text-transform: none;
+// }
+
+.banner-content-detail p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  color: #ffffff;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  text-align: center;
+}
+
+// .contact-us-banner-detail h2 {
+//   font-weight: 700;
+//   font-size: 50px;
+//   line-height: 65px;
+//   color: #222222;
+//   margin-top: 0px;
+//   margin-bottom: 6px;
+//   text-align: center;
+// }
+
+// .contact-us-banner-detail p {
+//   font-weight: 400;
+//   font-size: 18px;
+//   line-height: 30px;
+//   letter-spacing: 1px;
+//   color: #6b7177;
+//   margin-top: 0px;
+//   margin-bottom: 0px;
+// }
+
+.contact-us-banner-detail {
+  padding: 0px;
+  background-repeat: no-repeat;
+  height: 260px;
+  background-size: cover;
+  background-position: 0px;
+  border-radius: 20px;
+  // position: relative;
+  // padding: 106px 100px 106px;
+}
+
+.ui-ux-detail {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #6b7177;
+}
+
+.text-head-one {
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 49px;
+  text-align: center;
+  color: #222222;
+}
+
+.prof-team-outer-detail {
+  padding-top: 16px;
+  justify-content: center;
+}
+
+// .prof-team-card-detail {
+//   height: 636px;
+//   border: 1px solid #d6d6d6;
+//   border-radius: 10px;
+//   display: flex;
+//   flex-direction: column;
+//   align-items: start;
+//   width: 100%;
+//   box-sizing: border-box;
+//   padding: 18px 19px;
+//   position: relative;
+//   align-items: center;
+//   box-shadow: 0px 20px 24px -13px rgba(83, 79, 248, 0.16);
+//   margin-bottom: 8px;
+// }
+
+.prof-team-card-detail {
+  align-items: center;
+  border: 1px solid #ecedf2;
+  border-radius: 10px;
+  box-shadow: 0 20px 24px -13px rgba(56, 152, 226, 0.3019607843);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  // padding: 34px 20px 20px;
+  padding: 18px 19px;
+  position: relative;
+  width: 100%;
+  // height: 636px;
+  min-height: 617px;
+}
+
+.prof-team-img-detail {
+  margin-bottom: 15px;
+}
+
+.prof-team-img-detail img {
+  width: 100%;
+  height: 236px;
+  border-radius: 10px;
+}
+
+.team-name-detail {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 1px;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 8px !important;
+}
+
+.team-designation-detail {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #1a8fe3;
+  margin-bottom: 12px !important;
+}
+
+.team-review-detail {
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #6b7177;
+  text-align: center;
+  margin-bottom: 18px !important;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 3;
+  /* Number of lines to show */
+  line-clamp: 3;
+}
+
+.team-skill-chip-outer-detail {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+// .skill-chip-detail {
+//   background: rgba(26, 143, 227, 0.1);
+//   border-radius: 50px;
+//   font-weight: 700;
+//   font-size: 13px;
+//   line-height: 18px;
+//   letter-spacing: 1px;
+//   color: #1a8fe3;
+//   flex: none;
+//   order: 0;
+//   flex-grow: 0;
+//   padding: 10px;
+//   margin: 0px 10px 12px 0px;
+// }
+.skill-chip-detail {
+  background: rgba(26, 143, 227, .1) !important;
+  border-radius: 12px !important;
+  color: #1a8fe3;
+  flex: none !important;
+  flex-grow: 0 !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  line-height: 14px !important;
+  margin: 0 8px 9px 0 !important;
+  order: 0 !important;
+}
+
+.team-profile-btn-detail {
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 21px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #6b7177;
+  padding: 17px 0px;
+  width: 85%;
+  margin-top: 22px;
+  text-transform: capitalize;
+  position: absolute;
+  bottom: 30px;
+}
+
+.team-profile-btn-detail:hover {
+  background: rgba(26, 143, 227, 0.1);
+  border: 1px dashed #1a8fe3;
+  border-radius: 10px;
+}
+
+.team-profile-btn-detail span>span {
+  margin-left: 12px;
+}
+
+.detail-main-head h3 {
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 49px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #222222;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+}
+
+.process-box-main {
+  margin-bottom: 60px;
+}
+
+.process-box-main h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 49px;
+  text-align: center;
+  color: #222222;
+  text-transform: capitalize;
+}
+
+.process-box-main h2>span {
+  color: #1a8fe3;
+  font-weight: 700;
+  font-size: 38px;
+}
+
+.process-content-box {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.detail-main-head p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #6b7177;
+  margin-bottom: 20px;
+}
+
+.process-text-box {}
+
+.process-text-box h2 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 39px;
+  text-align: center;
+  letter-spacing: 1.32192px;
+  color: #222222;
+}
+
+.process-text-box p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 30px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #6b7177;
+}
+
+.detail-main-head h3 span {
+  color: #1a8fe3;
+  font-weight: 700;
+  font-size: 38px;
+}
+
+.detail-main-head-section h3 span {
+  color: #1a8fe3;
+  font-weight: 700;
+  font-size: 38px;
+}
+
+.detail-main-head-section h3 {
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 49px;
+  text-align: left;
+  letter-spacing: 1px;
+  color: #222222;
+  margin-bottom: 20px;
+  // text-transform: capitalize;
+}
+
+.detail-main-head-section p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  color: #6b7177;
+  // margin-bottom: 20px;
+  text-align: left;
+}
+
+// .detail-main-head-section ol {
+//   font-weight: 400;
+//   font-size: 16px;
+//   line-height: 30px;
+//   letter-spacing: 1px;
+//   color: #6b7177;
+//   text-align: left;
+//   padding-left: 20px;
+//   list-style: disc;
+//   // list-style: circle;
+// }
+.detail-main-head-section ol {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  text-align: left;
+  padding-left: 20px;
+  list-style: disc;
+
+  // list-style-color:#1a8fe3;
+
+}
+.detail-main-head-section ol li::marker {
+  color: #1a8fe3;
+}
+
+
+.website-retain-top {
+  margin-top: 85px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.creative-design-top {
+  margin-top: 101px;
+}
+
+.designer-sepcf-top {
+  margin: 101px 0px;
+}
+
+.mr-btm50 {
+  margin-bottom: 50px;
+}
+
+.mr-btm35 {
+  margin-bottom: 35px;
+}
+
+.over-text-left2 {
+  position: absolute !important;
+  left: -44px;
+  top: -50px;
+}
+
+.expertise-text {
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 26px;
+  color: #222222;
+  margin: 0px;
+  text-transform: capitalize;
+  // position: relative;
+  // top: -13px;
+}
+
+.expertise-desc {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  color: #6b7177;
+}
+
+.expertise-desc-outer:after {
+  position: absolute;
+  right: 20px;
+  top: 76%;
+  -webkit-transform: translateY(-50%);
+  transform: translateY(-50%);
+  content: "";
+  background: rgba(26, 143, 227, 0.1);
+  width: 124px;
+  height: 124px;
+  border-radius: 100%;
+}
+
+.expertise-outer-box {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 24px rgba(0, 0, 0, .1);
+  padding: 62px 25px 25px 56px;
+  min-height: 250px;
+}
+
+.mrgn-btm-25 {
+  margin-bottom: 25px;
+}
+
+// Developer Expertise
+.dev-expertise-outer {
+  background: #ffffff;
+  border: 1.32192px solid #ecedf2;
+  border-radius: 13.2192px;
+  padding: 30px 24px;
+  // height: 320px;
+}
+
+.dev-disc:after {
+  position: absolute;
+  left: 0px;
+  top: 45%;
+  -webkit-transform: translateY(-50%);
+  transform: translateY(-50%);
+  content: "";
+  background: rgba(26, 143, 227, 0.1);
+  width: 67px;
+  height: 67px;
+  border-radius: 100%;
+}
+
+.dev-expertise-text {
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 27px;
+  letter-spacing: 1.32192px;
+  color: #222222;
+  margin-bottom: 25px;
+}
+
+.dev-expertise-desc {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  color: #6b7177;
+}
+
+.dev-sec-outer {
+  margin-top: 100px;
+  margin-bottom: 60px;
+}
+
+.dev-bg-img {
+  padding: 100px 0px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.dev-grid-mrgn {}
+
+.tech-logo-sec {
+  margin-top: 100px;
+  margin-bottom: 65px;
+}
+
+.tech-logo {
+  padding-left: 160px;
+}
+
+.tech-logo img {
+  width: 80%;
+  object-fit: contain;
+}
+
+.hire-dev-img-outer {}
+
+@media (max-width: 1199px) {
+  .prof-team-card-detail {
+    height: auto;
+  }
+
+  .team-profile-btn-detail {
+    width: 100%;
+    position: relative;
+    bottom: 0px;
+  }
+}
+
+@media (max-width: 767px) {
+  .banner-content-detail h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .banner-content-detail p {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .contact-us-banner-detail {
+    height: 210px;
+    background-position: 60% 0%;
+  }
+
+  .prof-team-outer-detail {
+    padding-top: 15px;
+  }
+
+  .website-retain-top {
+    margin-top: 15px;
+    padding: 30px 0px 0px;
+  }
+
+  .detail-main-head-section h3 {
+    font-size: 23px;
+    line-height: 30px;
+    text-align: left;
+  }
+
+  .designer-sepcf-top {
+    margin: 40px 0px;
+  }
+
+  .detail-main-head h3 {
+    text-align: left;
+    font-size: 23px;
+    line-height: 30px;
+  }
+
+  .detail-main-head-section p {
+    font-size: 14px;
+    line-height: 192%;
+  }
+
+  .detail-main-head p {
+    font-size: 14px;
+    line-height: 192%;
+    text-align: left;
+  }
+
+  .expertise-text {
+    font-size: 23px;
+    line-height: 32px;
+  }
+
+  .over-text-img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .over-text-left2 {
+    left: -24px;
+    top: -36px;
+  }
+
+  .expertise-desc {
+    font-size: 14px;
+    line-height: 30px;
+    margin-bottom: 30px;
+  }
+
+  .mr-btm50 {
+    margin-bottom: 25px;
+  }
+
+  .mr-btm35 {
+    margin-bottom: 20px;
+  }
+
+  .expertise-desc-outer:after {
+    right: 16px;
+    width: 100px;
+    height: 100px;
+  }
+
+  .prof-team-img-detail img {
+    height: 290px;
+  }
+
+  .prof-team-img-detail {
+    width: 100%;
+  }
+
+  .expertise-grid-outer {
+    margin-bottom: 25px;
+  }
+
+  .detail-main-head p {
+    margin-bottom: 12px;
+  }
+
+  // .skill-chip-detail {
+  //   margin: 0px 10px;
+  // }
+  .team-skill-chip-outer-detail {
+    justify-content: center;
+  }
+
+  .ui-main-padding {
+    padding: 45px 0px 40px;
+  }
+
+  .expertise-outer-box {
+    padding: 48px 25px 25px 35px;
+    height: auto;
+  }
+
+  .banner-top-padd-hiring {
+    padding: 30px 0px 0px;
+  }
+
+  .dev-bg-img {
+    padding: 50px 0px;
+  }
+
+  .dev-sec-outer {
+    margin-top: 10px;
+    margin-bottom: 30px;
+  }
+
+  .dev-grid-mrgn {
+    margin: 10px 0px;
+  }
+
+  .dev-grid-mrgn:last-child {
+    margin-bottom: 0px;
+  }
+
+  .dev-expertise-text {
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+
+  .dev-expertise-desc {
+    font-size: 13px;
+  }
+
+  .dev-expertise-outer {
+    padding: 25px 24px;
+    height: auto;
+  }
+
+  .tech-logo-sec {
+    margin-top: 40px;
+    margin-bottom: 50px;
+  }
+
+  .tech-logo {
+    padding-left: 60px;
+  }
+
+  .tech-logo img {
+    width: 80px;
+    height: 45px;
+  }
+
+  .hire-dev-img-outer {
+    margin-bottom: 20px;
+  }
+
+  .process-box-main h2 {
+    font-size: 23px;
+    line-height: 30px;
+  }
+
+  .process-text-box h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .process-text-box p {
+    font-size: 13px;
+    line-height: 24px;
+  }
+
+  .process-content-box {
+    margin-bottom: 30px;
+  }
+}

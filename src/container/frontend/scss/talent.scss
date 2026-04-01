@@ -1,0 +1,398 @@
+.talent-bg-padding {
+    padding: 20px 0px 21px;
+}
+
+.talent-banner{
+    padding: 0px;
+    background-repeat: no-repeat;
+    height: 300px;
+    background-size: cover;
+    background-position: 0px;
+    border-radius: 20px;
+}
+
+.banner-img{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.talent-padding-bottom{
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+
+.talent-padding-bottom li{
+    padding: 0px;
+}
+
+.talent-mr-right{
+    margin-right: 55px;
+}
+
+.talent-banner-img {
+    background: #D9D9D9;
+    border-radius: 100%;
+    height: 118px;
+    width: 118px;
+    object-fit: cover;
+    border: 1px solid #ECEDEE;
+}
+
+.banner-content-main{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.talent-banner-h3 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 26px;
+    color: #000000;
+    margin-top: 9px;
+    margin-bottom: 12px;
+    text-overflow: ellipsis !important;
+    word-break: break-word;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+}
+
+.talent-banner-p {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    color: #818181;
+    margin-bottom: 15px;
+    text-overflow: ellipsis !important;
+    word-break: break-word;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    text-align: justify;
+}
+
+.talent-banner-reviews>ul {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px 0px 0px;
+    margin: 0;
+    list-style: none;
+    align-items: center;
+}
+
+.talent-banner-reviews ul>li {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-right: 40px;
+}
+
+.talent-banner-reviews ul>li:last-child {
+    padding-left: 45px;
+}
+
+.talent-banner-reviews .star-icon{
+    margin-right: 8px;
+}
+
+.address-icon{
+    left: 0px;
+    width: 21px;
+    height: 21px;
+    content: '';
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: 0px 0px;
+}
+
+.banner-views-span{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    color: #000000;
+    margin-right: 17px;
+}
+
+.banner-reviews-span{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.banner-address-span{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    color: rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.banner-content{
+    z-index: 0px;
+}
+
+.talent-banner h2{
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 52px;
+    color: #FFFFFF;
+    margin-top: 0px;
+    margin-bottom: 6px;
+}
+
+.talent-education{
+    margin-top: 70px;
+}
+
+.talent-education h4{
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 33px;
+    text-transform: capitalize;
+    color: #222222;
+    margin-top: 0px;
+}
+
+.about-talent{
+    padding-bottom: 49px;
+}
+
+.about-talent-border-bottom{
+    border-bottom: 1px solid #D6D6D6;
+}
+
+.about-talent h4{
+    margin-bottom: 20px;
+}
+
+.about-talent p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #6B7177;
+    margin: 0px;
+}
+
+.education{
+    padding-top: 49px;
+}
+
+.my-skills-outer{
+    position: relative;
+    top: -120px;
+}
+
+.my-skills-one, .my-skills-two{
+    padding: 40px 28px 40px;
+    background: #FFFFFF;
+    border: 1px solid #D6D6D6;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+.my-skills-one h5, .my-skills-two h5{
+    font-weight: 700;
+    font-size: 23px;
+    line-height: 30px;
+    letter-spacing: 1px;
+    color: #222222;
+    margin-top: 0px;
+    margin-bottom: 35px;
+}
+
+.key-value-outer{
+    margin-bottom: 20px;
+}
+
+.key-value-outer:last-child{
+    margin-bottom: 0px;
+}
+
+.key {
+    position: relative;
+    padding-left: 45px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #212121;
+    margin-bottom:15px;
+}
+
+.key span {
+    left: 0px;
+    content: '';
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: 0px 0px;
+}
+
+.key div p{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    color: #6B7177;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.value{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    color: #222222;
+}
+
+.my-skill-chip-outer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+}
+
+.skill-chip-talent {
+    background: rgba(0, 192, 173, 0.1);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 1px;
+    color: #1A8FE3;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    margin-bottom: 5px;
+    padding: 10px;
+}
+
+.education h4{
+    margin-bottom: 28px;
+}
+
+.education-box{
+    position: relative;
+    margin-bottom: 35px;
+    padding-left: 81px;
+}
+
+.education-box h5{
+    font-weight: 500;
+    font-size: 23px;
+    line-height: 30px;
+    color: #222222;
+    margin-top: 0px;
+    margin-bottom: 8px;
+}
+
+.education-box h6{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 23px;
+    color: #1A8FE3;
+    margin-top: 0px;
+    margin-bottom: 12px;
+}
+
+.education-box p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 1px;
+    color: #6B7177;
+    margin-bottom: 0px;
+}
+
+.edu-year-chip {
+    background: rgba(0, 192, 173, 0.01);
+    border-radius: 40.7801px;
+    border: 1px dashed #1A8FE3;
+    font-weight: 700;
+    font-size: 10px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    color: #1A8FE3;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    padding: 10px;
+    margin-bottom: 16px;
+}
+
+.education-box .pt-line {
+    position: absolute;
+    left: 0;
+    top: 14px;
+    height: 100%;
+    line-height: 14px;
+}
+
+.education-box .title-text-in {
+    position: absolute;
+    left: 7px;
+    top: -4px;
+    z-index: 11;
+    width: 12px;
+    height: 12px;
+    background: #1A8FE3;
+    border-radius: 100%;
+}
+
+.education-box .pt-line::before, .education-box .pt-line::after {
+    content: "";
+    position: absolute;
+}
+
+.education-box .pt-line::before {
+    width: 1px;
+    height: 100%;
+    top: 18px;
+    right: -13px;
+    border: none;
+    border-left: 0.5px dashed #1A8FE3;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(180deg);
+}
+
+.education-box .pt-line::after {
+    top: -14px;
+    right: -28px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(0, 192, 173, 0.2);
+}
+.education .education-box:last-child .pt-line::before {
+   display: none;
+} 
+
+@media(max-width: 1279px) {
+    .talent-bg-padding {
+        padding: 40px 0px 0px;
+    }
+
+    .my-skills-outer {
+        position: static;
+    }
+
+    .talent-education {
+        margin-top: 50px;
+    }
+}
+
+@media(max-width: 767px){
+}
+
+@media(max-width: 599px){
+    .talent-banner{
+        height: auto;
+        padding: 20px 20px 30px;
+    }
+}
